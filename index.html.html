@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SMM Panel</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- الصفحة الرئيسية -->
+<div id="home">
+  <h1>مرحبًا بك في SMM Panel</h1>
+  <div id="auth">
+    <input type="text" id="username" placeholder="اسم المستخدم أو رقم الهاتف">
+    <input type="password" id="password" placeholder="كلمة المرور">
+    <button onclick="registerUser()">تسجيل جديد</button>
+    <button onclick="loginUser()">تسجيل الدخول</button>
+  </div>
+</div>
+
+<!-- لوحة التحكم -->
+<div id="dashboard" style="display:none;">
+  <h2>لوحة التحكم</h2>
+  <p>مرحبًا، <span id="userDisplay"></span></p>
+  <nav>
+    <button onclick="showTab('services')">الخدمات</button>
+    <button onclick="showTab('wallet')">المحفظة</button>
+    <button onclick="showTab('orders')">الطلبات</button>
+    <a href="https://wa.me/01278240739" target="_blank">الدعم الفني</a>
+  </nav>
+
+  <div id="tabContent">
+    <!-- الخدمات -->
+    <div id="services" class="tab" style="display:none;"></div>
+    <!-- المحفظة -->
+    <div id="wallet" class="tab" style="display:none;">
+      <h3>شحن المحفظة</h3>
+      <p>حول للمحمول: 01278240739</p>
+      <input type="text" id="walletAmount" placeholder="المبلغ">
+      <button onclick="addWallet()">شحن</button>
+      <p>رصيدك الحالي: <span id="balance">0</span> جنيه</p>
+    </div>
+    <!-- الطلبات -->
+    <div id="orders" class="tab" style="display:none;"></div>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

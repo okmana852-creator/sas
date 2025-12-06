@@ -1,0 +1,62 @@
+/* style.css */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  margin: 0;
+  padding: 0;
+}
+
+#home {
+  text-align: center;
+  padding: 50px;
+}
+
+#auth input {
+  display: block;
+  margin: 10px auto;
+  padding: 10px;
+  width: 200px;
+}
+
+#auth button {
+  margin: 5px;
+  padding: 10px 20px;
+  cursor: pointer;
+}
+
+#dashboard {
+  max-width: 800px;
+  margin: 20px auto;
+  padding: 20px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+nav button, nav a {
+  margin: 5px;
+  padding: 8px 15px;
+  cursor: pointer;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  text-decoration: none;
+}
+
+.tab {
+  margin-top: 20px;
+}
+
+input, button {
+  font-size: 16px;
+}
+
+@media (max-width: 600px) {
+  #dashboard {
+    width: 95%;
+  }
+  #auth input {
+    width: 90%;
+  }
+}
